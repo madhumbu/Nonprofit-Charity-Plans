@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Charity Pricing Table</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            background-color: #f8f9fa;
+            color: #34495e;
+            padding: 40px;
+        }
+        .pricing-wrapper {
+            max-width: 1100px;
+            margin: auto;
+        }
+        .main-title {
+            text-align: center;
+            font-size: 34px;
+            color: #2c3e50;
+            font-weight: 700;
+            margin-bottom: 50px;
+        }
+        .pricing-table {
+            width: 100%;
+            border-collapse: collapse;
+        }
+        .pricing-table th, .pricing-table td {
+            padding: 25px 15px;
+            text-align: center;
+            vertical-align: top;
+        }
+        .pricing-table thead th {
+            border-bottom: 2px solid #eaecef;
+            padding-bottom: 30px;
+        }
+        .pricing-table .plan-name {
+            font-size: 18px;
+            font-weight: 600;
+            margin: 15px 0 5px 0;
+        }
+        .plan-description {
+            font-size: 14px;
+            color: #7f8c8d;
+            font-weight: 400;
+            min-height: 40px;
+            margin: 0 0 15px 0;
+        }
+        .btn {
+            display: inline-block;
+            background-color: #16a085;
+            color: #fff;
+            padding: 12px 30px;
+            border-radius: 6px;
+            text-decoration: none;
+            font-weight: 600;
+            font-size: 14px;
+            margin-bottom: 5px;
+        }
+        .btn:hover {
+            background-color: #13856d;
+        }
+        .learn-more {
+            font-size: 14px;
+            color: #16a085;
+            text-decoration: none;
+            font-weight: 500;
+        }
+        .pricing-table tbody th, .pricing-table tbody td {
+            border-bottom: 1px solid #eaecef;
+            padding-top: 20px;
+            padding-bottom: 20px;
+        }
+        .pricing-table tbody th {
+            text-align: left;
+            font-weight: 500;
+            color: #2c3e50;
+        }
+        .info-icon {
+            display: inline-block;
+            border: 1px solid #bdc3c7;
+            border-radius: 50%;
+            width: 16px;
+            height: 16px;
+            text-align: center;
+            line-height: 16px;
+            font-size: 11px;
+            color: #7f8c8d;
+            cursor: help;
+        }
+        .check-mark {
+            color: #27ae60;
+            font-size: 20px;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+<div class="pricing-wrapper">
+    <h1 class="main-title">Nonprofit & Charity Plans</h1>
+    <table class="pricing-table">
+        <thead>
+            <tr>
+                <th style="width: 20%;">
+                    <div style="width:160px; height:120px; background:#eafaf1; border-radius:8px; margin:auto;"></div>
+                </th>
+                <th style="width: 20%;">
+                    <h2 class="plan-name">Starter</h2>
+                    <p class="plan-description">Basic online fundraising for individuals</p>
+                    <a href="#" class="btn">Get Started</a><br>
+                    <a href="#" class="learn-more">Learn more</a>
+                </th>
+                <th style="width: 20%;">
+                    <h2 class="plan-name">Community</h2>
+                    <p class="plan-description">Essential tools for local nonprofits</p>
+                    <a href="#" class="btn">Get Started</a><br>
+                    <a href="#" class="learn-more">Learn more</a>
+                </th>
+                <th style="width: 20%;">
+                    <h2 class="plan-name">Growth</h2>
+                    <p class="plan-description">Everything you need to scale your impact</p>
+                    <a href="#" class="btn">Contact Us</a><br>
+                    <a href="#" class="learn-more">Learn more</a>
+                </th>
+                <th style="width: 20%;">
+                    <h2 class="plan-name">Enterprise</h2>
+                    <p class="plan-description">Advanced features for global charities</p>
+                    <a href="#" class="btn">Contact Us</a><br>
+                    <a href="#" class="learn-more">Learn more</a>
+                </th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr><th colspan="5" style="text-align:left; font-size:18px; font-weight:600; padding-top:30px; background-color: #dfe6e9;">Pricing</th></tr>
+            <tr>
+                <th>Plan cost <span class="info-icon">i</span></th>
+                <td>Free</td>
+                <td>Free</td>
+                <td>Contact us</td>
+                <td>Contact us</td>
+            </tr>
+            <tr>
+                <th>Platform fee <span class="info-icon">i</span></th>
+                <td>0%</td>
+                <td>3.5%</td>
+                <td>2%</td>
+                <td>Custom</td>
+            </tr>
+            <tr>
+                <th>Payment processing</th>
+                <td>2.9% + 30¢</td>
+                <td>2.9% + 30¢</td>
+                <td>2.5% + 30¢</td>
+                <td>Custom</td>
+            </tr>
+            <tr><th colspan="5" style="text-align:left; font-size:18px; font-weight:600; padding-top:30px; background-color: #ced6e0;">Features</th></tr>
+            <tr>
+                <th>Unlimited fundraising campaigns</th>
+                <td class="check-mark">✔</td>
+                <td class="check-mark">✔</td>
+                <td class="check-mark">✔</td>
+                <td class="check-mark">✔</td>
+            </tr>
+            <tr>
+                <th>Instant access to raised funds</th>
+                <td class="check-mark">✔</td>
+                <td class="check-mark">✔</td>
+                <td class="check-mark">✔</td>
+                <td class="check-mark">✔</td>
+            </tr>
+        </tbody>
+    </table>
+</div>
+</body>
+</html>
